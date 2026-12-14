@@ -1,0 +1,16 @@
+{
+  "name": "octagon-vk-level-6",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "node-vk-bot-api": "3.5.0",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}
